@@ -1,0 +1,6 @@
+{
+  "name": "Stodoła Ambroszczówka",
+  "description": "Stodoła Ambroszczówka — 120-letnia stodoła z Mazur, sala do 150 osób, 3000m² ogrodu. Wesela, komunie, chrzciny, eventy. Gójszcz, Mrozy. Tel: 793 083 178",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

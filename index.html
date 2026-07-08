@@ -1,0 +1,1962 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stodoła Ambroszczówka – Wesela, Uroczystości · Gójszcz, Mrozy</title>
+    <meta name="description" content="Stodoła Ambroszczówka — 120-letnia stodoła z Mazur, sala do 150 osób, 3000m² ogrodu. Wesela, komunie, chrzciny, eventy. Gójszcz, Mrozy. Tel: 793 083 178" />
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="https://i.ibb.co/Dg8LnxZp/555350645-826081933094978-1567746172789629589-n.jpg" type="image/jpeg">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome (for Facebook icon) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+      /* --- CSS CUSTOM PROPERTIES --- */
+      :root {
+        --purple: #2F2754;
+        --purple-dark: #1E1836;
+        --purple-mid: #4A3D80;
+        --purple-light: #6B5FA8;
+        --lavender: #E8E4F8;
+        --gold: #C8A85A;
+        --gold-light: #E0C07A;
+        --page: #FDFCFF;
+        --surface: #F8F6FD;
+        --border: #DDD8F0;
+        --border-strong: #C4BCDC;
+        --text: #1A1428;
+        --text-2: #4A4060;
+        --muted: #8A82A0;
+        --white: #FFFFFF;
+      }
+
+      /* --- RESET & BASICS --- */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: 'Montserrat', sans-serif;
+        background-color: var(--page);
+        color: var(--text-2);
+        line-height: 1.76;
+        font-size: 0.95rem;
+        font-weight: 400;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* --- TYPOGRAPHY --- */
+      h1, h2, h3, h4, .serif-font {
+        font-family: 'Cormorant Garamond', serif;
+      }
+
+      h1 {
+        font-size: clamp(2.8rem, 7vw, 6.5rem);
+        font-weight: 300;
+        font-style: italic;
+        letter-spacing: 0.02em;
+        line-height: 0.92;
+        color: var(--white);
+      }
+
+      h2 {
+        font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+        font-weight: 600;
+        letter-spacing: 0.01em;
+        color: var(--text);
+        line-height: 1.2;
+      }
+
+      .script-font {
+        font-family: 'Great Vibes', cursive;
+      }
+
+      .label-text {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 500;
+        font-size: 0.7rem;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--gold);
+        display: block;
+      }
+
+      .text-center {
+        text-align: center;
+      }
+
+      /* --- DECORATIVE SYSTEM --- */
+      /* Element 1: Ornamental Divider */
+      .ornament {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin: 16px auto 24px;
+      }
+      
+      .ornament.left-aligned {
+        justify-content: flex-start;
+        margin: 16px 0 24px;
+      }
+      
+      .orn-line {
+        flex: 0 0 70px;
+        height: 1px;
+        background: rgba(200, 168, 90, 0.4);
+      }
+      
+      .orn-diamond {
+        font-family: 'Cormorant Garamond', serif;
+        color: var(--gold);
+        font-size: 0.8rem;
+      }
+
+      /* Element 2: Gold Rules */
+      .gold-rule-56 {
+        width: 56px;
+        height: 3px;
+        background-color: var(--gold);
+        border-radius: 2px;
+        margin: 14px 0 24px;
+      }
+
+      /* Element 3: Section Divider Band */
+      .divider-band {
+        width: 100%;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--gold), transparent);
+        margin: 0;
+      }
+
+      /* --- UTILITIES --- */
+      .section-container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* --- 2. PROMO BANNER --- */
+      .promo-banner {
+        background-color: var(--gold);
+        color: var(--purple);
+        text-align: center;
+        padding: 10px 16px;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 600;
+        font-size: 0.85rem;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        z-index: 105;
+        position: relative;
+      }
+
+      /* --- 3. NAVIGATION (STICKY) --- */
+      .main-nav {
+        position: sticky;
+        top: 0;
+        background: rgba(47, 39, 84, 0.97);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-bottom: 1px solid rgba(200, 168, 90, 0.2);
+        z-index: 100;
+        transition: all 0.2s ease;
+      }
+
+      .nav-container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 24px;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+      }
+
+      .nav-logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+      }
+
+      .logo-img {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid var(--gold);
+      }
+
+      .logo-text {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .logo-sub {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 300;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 0.72rem;
+        letter-spacing: 0.15em;
+        line-height: 1;
+      }
+
+      .logo-main {
+        color: var(--gold);
+        font-size: 1.3rem;
+        line-height: 1.2;
+      }
+
+      .nav-menu {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 24px;
+      }
+
+      .nav-link {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 500;
+        font-size: 0.82rem;
+        letter-spacing: 0.1em;
+        color: rgba(255, 255, 255, 0.65);
+        text-decoration: none;
+        text-transform: uppercase;
+        transition: color 0.2s ease;
+      }
+
+      .nav-link:hover {
+        color: var(--white);
+      }
+
+      .nav-cta-btn {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 500;
+        font-size: 0.8rem;
+        color: var(--gold);
+        text-decoration: none;
+        border: 1px solid var(--gold);
+        padding: 8px 20px;
+        border-radius: 2px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        transition: all 0.2s ease;
+      }
+
+      .nav-cta-btn:hover {
+        background-color: var(--gold);
+        color: var(--purple);
+      }
+
+      .nav-cb {
+        display: none;
+      }
+
+      .nav-burger {
+        display: none;
+        font-size: 2rem;
+        cursor: pointer;
+        color: var(--white);
+        line-height: 1;
+        user-select: none;
+      }
+
+      /* --- 4. HERO SECTION --- */
+      .hero-section {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        align-items: flex-end;
+        background-image: url('https://i.ibb.co/0RRHKM3q/491923236-707467071623132-5691183507583519178-n.jpg');
+        background-size: cover;
+        background-position: center;
+        overflow: hidden;
+        padding: 80px 0;
+      }
+
+      .hero-bg-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to bottom, rgba(47, 39, 84, 0.45) 0%, rgba(47, 39, 84, 0.65) 55%, rgba(30, 24, 54, 0.97) 100%);
+        z-index: 1;
+      }
+
+      .hero-side-text {
+        position: absolute;
+        top: 120px;
+        right: 24px;
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 300;
+        color: rgba(255, 255, 255, 0.08);
+        font-size: 0.65rem;
+        letter-spacing: 0.3em;
+        z-index: 2;
+        white-space: nowrap;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 max(24px, 6vw) max(40px, 6vh);
+      }
+
+      .hero-label {
+        margin-bottom: 12px;
+      }
+
+      .hero-divider {
+        width: 48px;
+        height: 1px;
+        background: var(--gold);
+        margin: 14px 0;
+      }
+
+      .hero-title-container {
+        margin-bottom: 24px;
+      }
+
+      .hero-title-sub {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 300;
+        color: rgba(255, 255, 255, 0.55);
+        font-size: 0.9rem;
+        letter-spacing: 0.25em;
+        margin-bottom: 8px;
+      }
+
+      .hero-h1 {
+        color: var(--white);
+        margin-bottom: -10px;
+      }
+
+      .hero-script {
+        color: var(--gold);
+        font-size: clamp(2.5rem, 6vw, 5.5rem);
+        line-height: 1.1;
+        margin-left: 20px;
+      }
+
+      .hero-desc {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 300;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 1rem;
+        max-width: 480px;
+        margin-bottom: 28px;
+        line-height: 1.7;
+      }
+
+      .hero-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 32px;
+      }
+
+      .hero-chip {
+        background: rgba(200, 168, 90, 0.12);
+        border: 1px solid rgba(200, 168, 90, 0.3);
+        padding: 6px 14px;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 0.8rem;
+        border-radius: 2px;
+      }
+
+      .hero-links {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+      }
+
+      .hero-link-primary {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 600;
+        font-size: 0.9rem;
+        color: var(--gold);
+        text-decoration: none;
+        transition: color 0.2s ease;
+      }
+
+      .hero-link-primary:hover {
+        color: var(--white);
+      }
+
+      .hero-link-secondary {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.3);
+        text-decoration: none;
+        transition: color 0.2s ease;
+      }
+
+      .hero-link-secondary:hover {
+        color: rgba(255, 255, 255, 0.65);
+      }
+
+      /* --- 5. STATS BAR --- */
+      .stats-bar {
+        background-color: var(--purple);
+        padding: 36px 0;
+        border-top: 1px solid rgba(200, 168, 90, 0.2);
+        border-bottom: 1px solid rgba(200, 168, 90, 0.2);
+      }
+
+      .stats-container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .stat-item {
+        flex: 1;
+        text-align: center;
+      }
+
+      .stat-number {
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 600;
+        color: var(--gold);
+        font-size: 3rem;
+        line-height: 1;
+        margin-bottom: 4px;
+      }
+
+      .stat-label {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 300;
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+
+      .stat-divider {
+        width: 1px;
+        height: 48px;
+        background-color: rgba(200, 168, 90, 0.15);
+      }
+
+      /* --- 6. ABOUT SECTION --- */
+      .about-section {
+        padding: 96px 0;
+        background-color: var(--page);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 55% 45%;
+        gap: 72px;
+      }
+
+      .about-p {
+        font-family: 'Montserrat', sans-serif;
+        color: var(--text-2);
+        margin-bottom: 20px;
+        font-size: 0.95rem;
+        line-height: 1.76;
+      }
+
+      .features-list {
+        margin-top: 40px;
+      }
+
+      .feature-row {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .feature-row:last-child {
+        border-bottom: none;
+      }
+
+      .feature-icon {
+        font-size: 1.25rem;
+        flex-shrink: 0;
+      }
+
+      .feature-content {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 6px;
+      }
+
+      .feature-title {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 600;
+        color: var(--purple);
+        font-size: 0.95rem;
+      }
+
+      .feature-desc {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .about-right {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+      }
+
+      .contact-sticky-card {
+        background-color: var(--purple);
+        padding: 36px 32px;
+        border-radius: 2px;
+        position: sticky;
+        top: 120px;
+        box-shadow: 0 10px 30px rgba(30, 24, 54, 0.15);
+        border: 1px solid rgba(200, 168, 90, 0.15);
+      }
+
+      .card-label {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 500;
+        font-size: 0.7rem;
+        letter-spacing: 0.22em;
+        color: var(--gold);
+        text-transform: uppercase;
+      }
+
+      .card-divider-gold {
+        width: 40px;
+        height: 1px;
+        background-color: rgba(200, 168, 90, 0.3);
+        margin: 12px 0;
+      }
+
+      .card-phone {
+        display: block;
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 600;
+        font-size: 1.8rem;
+        color: var(--white);
+        text-decoration: none;
+        transition: color 0.2s ease;
+        margin-bottom: 4px;
+        line-height: 1.2;
+      }
+
+      .card-phone:hover {
+        color: var(--gold);
+      }
+
+      .card-email {
+        display: block;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        font-size: 0.875rem;
+        color: rgba(255, 255, 255, 0.45);
+        text-decoration: none;
+        transition: color 0.2s ease;
+        margin-top: 14px;
+        margin-bottom: 4px;
+      }
+
+      .card-email:hover {
+        color: var(--gold);
+      }
+
+      .card-address {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        font-size: 0.875rem;
+        color: rgba(255, 255, 255, 0.45);
+      }
+
+      .card-divider-muted {
+        height: 1px;
+        background-color: rgba(255, 255, 255, 0.1);
+        margin: 20px 0;
+      }
+
+      .card-footer-info {
+        font-family: 'Montserrat', sans-serif;
+        font-style: italic;
+        font-weight: 300;
+        font-size: 0.82rem;
+        color: rgba(255, 255, 255, 0.3);
+      }
+
+      /* --- 7. PROMO CALLOUT --- */
+      .promo-callout {
+        background-color: var(--gold);
+        padding: 32px 16px;
+        text-align: center;
+      }
+
+      .promo-callout-container {
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .promo-callout-h3 {
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 600;
+        font-style: italic;
+        font-size: clamp(1.4rem, 3vw, 2.2rem);
+        color: var(--purple);
+        margin-bottom: 6px;
+      }
+
+      .promo-callout-p {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        font-size: 0.9rem;
+        color: rgba(47, 39, 84, 0.7);
+      }
+
+      /* --- 8. EVENTS SECTION --- */
+      .events-section {
+        padding: 96px 0;
+        background-color: var(--surface);
+      }
+
+      .events-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 16px;
+        margin-top: 48px;
+      }
+
+      .event-card {
+        background-color: var(--white);
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--purple);
+        padding: 32px 24px;
+        border-radius: 2px;
+        transition: all 0.2s ease;
+      }
+
+      .event-icon {
+        font-size: 1.8rem;
+        display: block;
+        margin-bottom: 12px;
+      }
+
+      .event-title {
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 600;
+        font-size: 1.3rem;
+        color: var(--text);
+        margin-bottom: 8px;
+      }
+
+      .event-desc {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        color: var(--muted);
+        font-size: 0.875rem;
+        line-height: 1.65;
+      }
+
+      .event-card:hover {
+        border-top-color: var(--gold);
+        box-shadow: 0 4px 20px rgba(47, 39, 84, 0.1);
+        transform: translateY(-2px);
+      }
+
+      /* --- 9. GALLERY SECTION --- */
+      .gallery-section {
+        padding: 96px 0;
+        background-color: var(--purple-dark);
+        position: relative;
+      }
+
+      .text-white {
+        color: var(--white);
+      }
+
+      .gallery-tagline {
+        font-family: 'Cormorant Garamond', serif;
+        font-style: italic;
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 1.2rem;
+        margin-top: -12px;
+        margin-bottom: 40px;
+      }
+
+      .gallery-cb {
+        position: absolute;
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .gallery-grid {
+        columns: 4;
+        column-gap: 8px;
+        transition: all 0.3s ease;
+      }
+
+      .gallery-grid img {
+        margin-bottom: 8px;
+        break-inside: avoid;
+        width: 100%;
+        display: block;
+        border-radius: 2px;
+        transition: all 0.2s ease;
+      }
+
+      .gallery-grid img:hover {
+        opacity: 0.88;
+        outline: 2px solid var(--gold);
+        outline-offset: -2px;
+      }
+
+      .gallery-grid img.gallery-extra {
+        display: none;
+      }
+
+      .gallery-cb:checked ~ .gallery-grid img.gallery-extra {
+        display: block;
+      }
+
+      /* Lightbox modal styles */
+      .lightbox {
+        display: none;
+        position: fixed;
+        z-index: 10000;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(14, 11, 26, 0.95);
+        backdrop-filter: blur(10px);
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+
+      .lightbox.active {
+        display: flex;
+        opacity: 1;
+      }
+
+      .lightbox-content {
+        margin: auto;
+        display: block;
+        max-width: 90%;
+        max-height: 80vh;
+        border-radius: 4px;
+        border: 2px solid var(--gold);
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+        transform: scale(0.95);
+        transition: transform 0.3s ease;
+      }
+
+      .lightbox.active .lightbox-content {
+        transform: scale(1);
+      }
+
+      .lightbox-close {
+        position: absolute;
+        top: 20px;
+        right: 35px;
+        color: #fff;
+        font-size: 40px;
+        font-weight: 200;
+        transition: 0.3s;
+        cursor: pointer;
+        z-index: 10002;
+        width: 44px;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+
+      .lightbox-close:hover {
+        color: var(--gold);
+        background-color: rgba(255, 255, 255, 0.2);
+        transform: scale(1.1);
+      }
+
+      .lightbox-caption {
+        position: absolute;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80%;
+        text-align: center;
+        color: var(--white);
+        font-family: 'Montserrat', sans-serif;
+        font-size: 0.9rem;
+        letter-spacing: 0.05em;
+      }
+
+      .gallery-toggle {
+        border: 1px solid rgba(200, 168, 90, 0.5);
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 500;
+        font-size: 0.85rem;
+        color: var(--gold);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        padding: 10px 32px;
+        display: block;
+        margin: 32px auto 0;
+        width: fit-content;
+        cursor: pointer;
+        border-radius: 2px;
+        transition: all 0.2s ease;
+      }
+
+      .gallery-toggle:hover {
+        background-color: rgba(200, 168, 90, 0.1);
+      }
+
+      .toggle-less {
+        display: none;
+      }
+
+      .gallery-cb:checked ~ .gallery-toggle .toggle-more {
+        display: none;
+      }
+
+      .gallery-cb:checked ~ .gallery-toggle .toggle-less {
+        display: block;
+      }
+
+      /* --- 10. REVIEWS SECTION --- */
+      .reviews-section {
+        padding: 96px 0;
+        background-color: var(--page);
+        border-top: 1px solid var(--border);
+      }
+
+      .reviews-container {
+        display: flex;
+        gap: 0;
+        margin-top: 48px;
+      }
+
+      .review-block {
+        flex: 1;
+        padding: 0 28px;
+        border-left: 1px solid var(--border);
+      }
+
+      .review-block:first-child {
+        border-left: none;
+        padding-left: 0;
+      }
+
+      .review-block:last-child {
+        padding-right: 0;
+      }
+
+      .quote-mark {
+        font-family: 'Cormorant Garamond', serif;
+        color: rgba(47, 39, 84, 0.1);
+        font-size: 6rem;
+        line-height: 0.7;
+        margin-bottom: -10px;
+      }
+
+      .review-quote {
+        font-family: 'Cormorant Garamond', serif;
+        font-style: italic;
+        font-size: 1.05rem;
+        line-height: 1.75;
+        color: var(--text);
+        min-height: 120px;
+      }
+
+      .review-divider {
+        width: 40px;
+        height: 1px;
+        background-color: var(--border);
+        margin: 16px 0;
+      }
+
+      .review-stars {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 0.85rem;
+        color: var(--gold);
+        margin-bottom: 4px;
+      }
+
+      .review-author {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 300;
+        color: var(--muted);
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+
+      .fb-opinions {
+        margin-top: 64px;
+      }
+
+      .fb-link {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 500;
+        font-size: 0.72rem;
+        letter-spacing: 0.15em;
+        color: var(--purple);
+        text-decoration: none;
+        transition: color 0.2s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .fb-link:hover {
+        color: var(--gold);
+      }
+
+      /* --- 11. CONTACT SECTION --- */
+      .contact-section {
+        padding: 96px 0;
+        background-color: var(--purple);
+        border-top: 1px solid rgba(200, 168, 90, 0.2);
+      }
+
+      .contact-tagline {
+        font-family: 'Cormorant Garamond', serif;
+        font-style: italic;
+        color: rgba(255, 255, 255, 0.55);
+        font-size: 1.2rem;
+        margin-top: -12px;
+        margin-bottom: 48px;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        gap: 64px;
+      }
+
+      .contact-desc {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 0.95rem;
+        margin-bottom: 28px;
+        line-height: 1.76;
+      }
+
+      .contact-rows {
+        margin-bottom: 32px;
+      }
+
+      .contact-row-item {
+        border-bottom: 1px solid rgba(200, 168, 90, 0.12);
+        padding: 18px 0;
+      }
+
+      .contact-row-item:last-child {
+        border-bottom: none;
+      }
+
+      .contact-row-label {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 500;
+        font-size: 0.68rem;
+        letter-spacing: 0.15em;
+        color: rgba(200, 168, 90, 0.6);
+        text-transform: uppercase;
+        margin-bottom: 4px;
+      }
+
+      .contact-row-value {
+        font-size: 1rem;
+      }
+
+      .font-serif-strong {
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 600;
+        font-size: 1.25rem;
+      }
+
+      .contact-value-link {
+        color: var(--white);
+        text-decoration: none;
+        transition: color 0.2s ease;
+      }
+
+      .contact-value-link:hover {
+        color: var(--gold);
+      }
+
+      .text-white-muted {
+        color: rgba(255, 255, 255, 0.6);
+        font-family: 'Montserrat', sans-serif;
+      }
+
+      .text-gold-important {
+        color: var(--gold) !important;
+        font-weight: 500;
+      }
+
+      .contact-cta-btn {
+        display: block;
+        width: 100%;
+        background-color: var(--gold);
+        color: var(--purple);
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 600;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        text-align: center;
+        padding: 14px 32px;
+        border-radius: 2px;
+        text-decoration: none;
+        transition: all 0.2s ease;
+        box-shadow: 0 4px 16px rgba(200, 168, 90, 0.2);
+        margin-top: 24px;
+      }
+
+      .contact-cta-btn:hover {
+        background-color: var(--gold-light);
+        box-shadow: 0 4px 20px rgba(200, 168, 90, 0.4);
+      }
+
+      .contact-promo-badge {
+        background: rgba(200, 168, 90, 0.1);
+        border: 1px solid rgba(200, 168, 90, 0.3);
+        padding: 12px 20px;
+        border-radius: 2px;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 500;
+        color: var(--gold);
+        font-size: 0.85rem;
+        text-align: center;
+        margin-top: 16px;
+      }
+
+      .map-placeholder-box {
+        background-color: rgba(255, 255, 255, 0.05);
+        border: 1px dashed rgba(200, 168, 90, 0.3);
+        border-radius: 2px;
+        height: 380px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 24px;
+      }
+
+      .map-placeholder-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .map-icon {
+        font-size: 2.5rem;
+      }
+
+      .map-address-text {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        font-size: 1.1rem;
+        color: var(--white);
+      }
+
+      .map-desc-text {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 300;
+        font-size: 0.85rem;
+        color: rgba(255, 255, 255, 0.4);
+      }
+
+      /* --- 12. FOOTER --- */
+      .main-footer {
+        background-color: var(--purple-dark);
+        border-top: 1px solid rgba(200, 168, 90, 0.15);
+        padding: 48px 16px;
+        text-align: center;
+      }
+
+      .footer-container {
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .footer-logo {
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .footer-logo-img {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid var(--gold);
+      }
+
+      .footer-logo-text {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .footer-logo-sub {
+        font-family: 'Cormorant Garamond', serif;
+        font-style: italic;
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 0.9rem;
+        letter-spacing: 0.1em;
+        line-height: 1;
+      }
+
+      .footer-logo-main {
+        color: var(--gold);
+        font-size: 1.8rem;
+        line-height: 1.2;
+      }
+
+      .ornament.dark-bg {
+        margin: 14px auto;
+      }
+
+      .footer-info {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 300;
+        color: rgba(255, 255, 255, 0.25);
+        font-size: 0.78rem;
+        letter-spacing: 0.05em;
+      }
+
+      .footer-copyright {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 300;
+        color: rgba(255, 255, 255, 0.12);
+        font-size: 0.72rem;
+        margin-top: 12px;
+      }
+
+      /* --- RESPONSIVE BREAKPOINTS (MEDIA QUERIES) --- */
+      @media (max-width: 900px) {
+        .about-grid {
+          grid-template-columns: 1fr;
+          gap: 48px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        /* Section general settings */
+        body {
+          font-size: 0.9rem;
+        }
+        
+        /* 2. Promo banner */
+        .promo-banner {
+          font-size: 0.75rem;
+          padding: 8px 12px;
+        }
+
+        /* 3. Navigation with full-screen menu overlay */
+        .nav-burger {
+          display: block;
+          position: relative;
+          z-index: 105;
+        }
+
+        .nav-menu {
+          display: none;
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100vw;
+          height: 100vh;
+          background: var(--purple-dark);
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap: 40px;
+          z-index: 101;
+          padding: 24px;
+        }
+
+        .nav-links {
+          flex-direction: column;
+          align-items: center;
+          gap: 28px;
+        }
+
+        .nav-link {
+          font-size: 1.25rem;
+          letter-spacing: 0.15em;
+          color: rgba(255, 255, 255, 0.75);
+        }
+
+        .nav-link:hover {
+          color: var(--gold);
+        }
+
+        .nav-cb:checked ~ .nav-menu {
+          display: flex;
+        }
+
+        .nav-cb:checked ~ .nav-burger {
+          color: var(--gold);
+        }
+
+        /* 4. Hero */
+        .hero-section {
+          align-items: center;
+          padding-top: 120px;
+        }
+        
+        .hero-side-text {
+          display: none;
+        }
+        
+        .hero-content {
+          padding-bottom: 20px;
+        }
+        
+        .hero-chips {
+          gap: 8px;
+          margin-bottom: 24px;
+        }
+
+        .hero-chip {
+          padding: 5px 12px;
+          font-size: 0.75rem;
+        }
+
+        .hero-links {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 16px;
+        }
+
+        /* 5. Stats bar: 2x2 grid */
+        .stats-container {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 24px 12px;
+        }
+        
+        .stat-divider {
+          display: none;
+        }
+        
+        .stat-item {
+          border-bottom: 1px solid rgba(200, 168, 90, 0.1);
+          padding-bottom: 12px;
+        }
+        
+        .stat-item:nth-child(n+5) {
+          border-bottom: none;
+          padding-bottom: 0;
+        }
+
+        .stat-number {
+          font-size: 2.2rem;
+        }
+
+        .stat-label {
+          font-size: 0.72rem;
+        }
+
+        /* 6. About section: sticky card moves below */
+        .about-right {
+          margin-top: 12px;
+        }
+        
+        .contact-sticky-card {
+          position: static;
+        }
+
+        /* 8. Events section: minmax naturally wraps */
+        .events-grid {
+          grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+          gap: 12px;
+        }
+
+        /* 9. Gallery: columns: 2 */
+        .gallery-grid {
+          columns: 2;
+        }
+
+        /* 10. Reviews: stack columns */
+        .reviews-container {
+          flex-direction: column;
+          gap: 48px;
+        }
+
+        .review-block {
+          border-left: none;
+          padding: 0;
+        }
+
+        .review-quote {
+          min-height: auto;
+        }
+
+        /* 11. Contact */
+        .contact-grid {
+          grid-template-columns: 1fr;
+          gap: 48px;
+        }
+
+        .map-placeholder-box {
+          height: 300px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        /* Section padding adjusts for micro screens */
+        .about-section, .events-section, .gallery-section, .reviews-section, .contact-section {
+          padding: 64px 0;
+        }
+        
+        /* 9. Gallery: columns: 1 */
+        .gallery-grid {
+          columns: 1;
+        }
+      }
+
+      /* --- ANIMATIONS SYSTEM --- */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Hero section staggering onload animations */
+      .hero-label {
+        opacity: 0;
+        animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        animation-delay: 0.1s;
+      }
+
+      .hero-divider {
+        opacity: 0;
+        animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        animation-delay: 0.2s;
+      }
+
+      .hero-title-container {
+        opacity: 0;
+        animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        animation-delay: 0.3s;
+      }
+
+      .hero-desc {
+        opacity: 0;
+        animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        animation-delay: 0.5s;
+      }
+
+      .hero-chips {
+        opacity: 0;
+        animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        animation-delay: 0.7s;
+      }
+
+      .hero-links {
+        opacity: 0;
+        animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        animation-delay: 0.9s;
+      }
+
+      /* Scroll Animation Classes */
+      .animate-on-scroll {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .animate-on-scroll.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Hover micro-interactions */
+      .nav-cta-btn, .contact-cta-btn {
+        transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .nav-cta-btn:hover, .contact-cta-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(200, 168, 90, 0.3);
+      }
+
+      .event-card {
+        transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      }
+
+      .event-card:hover {
+        transform: translateY(-6px) scale(1.02) !important;
+        box-shadow: 0 15px 35px rgba(47, 39, 84, 0.15) !important;
+      }
+
+      .contact-sticky-card {
+        transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      }
+
+      .contact-sticky-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 15px 40px rgba(30, 24, 54, 0.25) !important;
+      }
+
+      /* Gallery hover enhancement */
+      .gallery-grid img {
+        border-radius: 4px !important;
+        transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.5s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      }
+
+      .gallery-grid img:hover {
+        transform: scale(1.04) !important;
+        filter: brightness(1.08) !important;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45) !important;
+        z-index: 10;
+        position: relative;
+      }
+
+      /* Animation timing delays */
+      .delay-100 { transition-delay: 100ms; }
+      .delay-200 { transition-delay: 200ms; }
+      .delay-300 { transition-delay: 300ms; }
+      .delay-400 { transition-delay: 400ms; }
+      .delay-500 { transition-delay: 500ms; }
+    </style>
+  </head>
+  <body>
+
+    <!-- 2. PROMO BANNER -->
+    <div class="promo-banner">
+      5% RABATU PRZY PODPISANIU UMOWY W TYM ROKU — ZAPYTAJ O WOLNE TERMINY
+    </div>
+
+    <!-- 3. NAVIGATION (STICKY) -->
+    <nav class="main-nav">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">
+          <img src="https://i.ibb.co/Dg8LnxZp/555350645-826081933094978-1567746172789629589-n.jpg" alt="Logo Stodoła Ambroszczówka" class="logo-img">
+          <div class="logo-text">
+            <span class="logo-sub">STODOŁA</span>
+            <span class="logo-main script-font">Ambroszczówka</span>
+          </div>
+        </a>
+        
+        <input type="checkbox" id="nav-open" class="nav-cb">
+        <label for="nav-open" class="nav-burger">≡</label>
+        
+        <div class="nav-menu">
+          <div class="nav-links">
+            <a href="#o-miejscu" class="nav-link">O Miejscu</a>
+            <a href="#oferta" class="nav-link">Oferta</a>
+            <a href="#galeria" class="nav-link">Galeria</a>
+            <a href="#opinie" class="nav-link">Opinie</a>
+            <a href="#kontakt" class="nav-link">Kontakt</a>
+          </div>
+          <div class="nav-cta-wrapper">
+            <a href="#kontakt" class="nav-cta-btn">Sprawdź termin</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 4. HERO SECTION (MIN-HEIGHT 100VH) -->
+    <header class="hero-section">
+      <div class="hero-bg-overlay"></div>
+      <div class="hero-side-text">WESELA · KOMUNIE · EVENTY · SESJE FILMOWE</div>
+      
+      <div class="hero-content">
+        <div class="hero-label label-text">Gójszcz · Mrozy · Mazowieckie</div>
+        
+        <div class="hero-divider"></div>
+        
+        <div class="hero-title-container">
+          <div class="hero-title-sub">STODOŁA</div>
+          <h1 class="hero-h1">
+            Wasza historia<br>
+            w wyjątkowym
+          </h1>
+          <div class="hero-script script-font">Ambroszczówka</div>
+        </div>
+        
+        <p class="hero-desc">
+          120-letnia stodoła przeniesiona z Mazur, otoczona lasem. Wesela, komunie, uroczystości, eventy firmowe — do 150 osób.
+        </p>
+        
+        <div class="hero-chips">
+          <span class="hero-chip">Wesela</span>
+          <span class="hero-chip">Uroczystości</span>
+          <span class="hero-chip">3000m² ogrodu</span>
+          <span class="hero-chip">150 osób</span>
+        </div>
+        
+        <div class="hero-links">
+          <a href="#kontakt" class="hero-link-primary">→ Sprawdź wolne terminy</a>
+          <a href="#galeria" class="hero-link-secondary">→ Galeria</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- 5. STATS BAR -->
+    <section class="stats-bar animate-on-scroll">
+      <div class="stats-container">
+        <div class="stat-item">
+          <div class="stat-number">120</div>
+          <div class="stat-label">Lat historii</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number">150</div>
+          <div class="stat-label">Miejsc</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number">3000</div>
+          <div class="stat-label">m² ogrodu</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number">75</div>
+          <div class="stat-label">m² tarasu</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ABOUT SECTION -->
+    <section id="o-miejscu" class="about-section">
+      <div class="section-container about-grid">
+        <div class="about-left animate-on-scroll">
+          <div class="label-text">O MIEJSCU</div>
+          <div class="ornament left-aligned">
+            <span class="orn-line"></span>
+            <span class="orn-diamond">◆</span>
+            <span class="orn-line"></span>
+          </div>
+          <h2>Miejsce, które pamięta.</h2>
+          <div class="gold-rule-56"></div>
+          
+          <p class="about-p">
+            120-letnia stodoła przeniesiona z Mazur i otoczona lasem. Przeszklona, klimatyczna, jedyna w swoim rodzaju — Stodoła Ambroszczówka to miejsce, gdzie każde wydarzenie staje się wyjątkowe.
+          </p>
+          <p class="about-p">
+            Blisko trasy i Kałuszyna (6km), a jednocześnie pośród lasów — idealne połączenie dostępności i kameralnej atmosfery.
+          </p>
+          
+          <div class="features-list">
+            <div class="feature-row">
+              <div class="feature-content">
+                <span class="feature-title">Sala do 150 osób</span>
+                <span class="feature-desc">— przeszklona stodoła z klimatem</span>
+              </div>
+            </div>
+            <div class="feature-row">
+              <div class="feature-content">
+                <span class="feature-title">3000 m² zielonego ogrodu</span>
+                <span class="feature-desc">— otoczonego lasem</span>
+              </div>
+            </div>
+            <div class="feature-row">
+              <div class="feature-content">
+                <span class="feature-title">Taras 75 m²</span>
+                <span class="feature-desc">— z widokiem na las</span>
+              </div>
+            </div>
+            <div class="feature-row">
+              <div class="feature-content">
+                <span class="feature-title">Domek dla pary młodej</span>
+                <span class="feature-desc">— klimatyzowany, z sejfem</span>
+              </div>
+            </div>
+            <div class="feature-row">
+              <div class="feature-content">
+                <span class="feature-title">Brak opłaty korkowej</span>
+                <span class="feature-desc">— alkohol po stronie gości</span>
+              </div>
+            </div>
+            <div class="feature-row">
+              <div class="feature-content">
+                <span class="feature-title">Gójszcz, Mrozy</span>
+                <span class="feature-desc">— 6 km od Kałuszyna</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-right animate-on-scroll delay-200">
+          <div class="contact-sticky-card">
+            <div class="card-label">KONTAKT</div>
+            <div class="card-divider-gold"></div>
+            <a href="tel:793083178" class="card-phone">793 083 178</a>
+            <a href="mailto:ambroszczowka@o2.pl" class="card-email">ambroszczowka@o2.pl</a>
+            <div class="card-address">Gójszcz, Mrozy 05-320</div>
+            <div class="card-divider-muted"></div>
+            <div class="card-footer-info">Dojazd: 6 km od Kałuszyna · wśród lasów</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PROMO CALLOUT -->
+    <section class="promo-callout">
+      <div class="promo-callout-container">
+        <h3 class="promo-callout-h3">5% rabatu przy podpisaniu umowy w tym roku</h3>
+        <p class="promo-callout-p">Zapytaj o wolne terminy i skorzystaj z wyjątkowej oferty</p>
+      </div>
+    </section>
+
+    <!-- 8. EVENTS SECTION -->
+    <section id="oferta" class="events-section">
+      <div class="section-container">
+        <div class="label-text text-center">IDEALNE NA</div>
+        <div class="ornament text-center">
+          <span class="orn-line"></span>
+          <span class="orn-diamond">◆</span>
+          <span class="orn-line"></span>
+        </div>
+        <h2 class="text-center">Każde wyjątkowe wydarzenie</h2>
+        
+        <div class="events-grid">
+          <div class="event-card animate-on-scroll">
+            <h4 class="event-title">Wesele</h4>
+            <p class="event-desc">Najważniejszy dzień w życiu — w otoczeniu lasu i historii 120-letniej stodoły</p>
+          </div>
+          
+          <div class="event-card animate-on-scroll delay-100">
+            <h4 class="event-title">Komunia</h4>
+            <p class="event-desc">Kameralna uroczystość w wyjątkowej atmosferze</p>
+          </div>
+          
+          <div class="event-card animate-on-scroll delay-200">
+            <h4 class="event-title">Urodziny</h4>
+            <p class="event-desc">Twoje przyjęcie, Twój styl — sala do 150 osób</p>
+          </div>
+          
+          <div class="event-card animate-on-scroll">
+            <h4 class="event-title">Event firmowy</h4>
+            <p class="event-desc">Integracje, konferencje, szkolenia — w niezwykłej przestrzeni</p>
+          </div>
+          
+          <div class="event-card animate-on-scroll delay-100">
+            <h4 class="event-title">Sesja filmowa</h4>
+            <p class="event-desc">Unikalna sceneria dla produkcji filmowych i zdjęciowych</p>
+          </div>
+          
+          <div class="event-card animate-on-scroll delay-200">
+            <h4 class="event-title">Chrzciny</h4>
+            <p class="event-desc">Pierwsza uroczystość maluszka w magicznym miejscu</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION DIVIDER BAND -->
+    <div class="divider-band"></div>
+
+    <!-- 9. GALLERY SECTION (CSS-ONLY EXPANDABLE) -->
+    <section id="galeria" class="gallery-section">
+      <div class="section-container">
+        <div class="label-text text-center">GALERIA</div>
+        <div class="ornament text-center">
+          <span class="orn-line"></span>
+          <span class="orn-diamond">◆</span>
+          <span class="orn-line"></span>
+        </div>
+        <h2 class="text-center text-white">Stodoła Ambroszczówka</h2>
+        <p class="gallery-tagline text-center">w obiektywie</p>
+        
+        <input type="checkbox" id="gallery-expand" class="gallery-cb">
+        
+        <div class="gallery-grid">
+          <!-- Always visible (1-8) -->
+          <img src="https://i.ibb.co/HD47HWLM/703002270-18088815590608268-3912314194121220594-n.jpg" alt="Stodoła Ambroszczówka galeria 1" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/5x22Z63f/703890815-18088840940608268-4717128375651572222-n.jpg" alt="Stodoła Ambroszczówka galeria 2" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/Kp8VL8Fx/703924581-18089183549608268-5530175896253613836-n.jpg" alt="Stodoła Ambroszczówka galeria 3" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/nMgFGg9c/703861372-18089285354608268-6032280754276813593-n.jpg" alt="Stodoła Ambroszczówka galeria 4" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/Rp220Hj8/706483543-18089285450608268-3273782559352574149-n.jpg" alt="Stodoła Ambroszczówka galeria 5" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/B2r9q8QL/705969021-18089285486608268-5628096932007401886-n.jpg" alt="Stodoła Ambroszczówka galeria 6" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/nsSLKz67/706257189-18089285522608268-4254422995374038062-n.jpg" alt="Stodoła Ambroszczówka galeria 7" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/1fgtf5S4/706744828-1013721594331010-2839203215034688749-n.jpg" alt="Stodoła Ambroszczówka galeria 8" referrerpolicy="no-referrer" loading="lazy">
+          
+          <!-- Hidden (9-28, class="gallery-extra") -->
+          <img src="https://i.ibb.co/nMZ2DB7H/706257174-1013721647664338-2543475231439082881-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 9" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/HD9J0mbC/704979005-1013721817664321-7576500308182086841-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 10" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/mCvP0NKS/705122341-1013721850997651-5422670018238833526-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 11" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/ymrq5VQ4/706317845-1013722064330963-1163097579925124368-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 12" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/tTLY4dgn/706690671-1013722180997618-3823079169045433567-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 13" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/hJ3d2XdX/705964603-1013722700997566-6843100547734900880-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 14" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/NdQfdS4X/703967200-18089285720608268-939298745702464132-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 15" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/YFFx7BDX/733095605-1045339344502568-272622045116719096-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 16" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/whSLR427/732769542-1045339374502565-8461765183164542982-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 17" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/chLqdMRm/736413069-1047808094255693-6619921187422072556-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 18" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/23WH3w4x/738261569-1047808137589022-4096523667066484932-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 19" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/zVdZYyW2/736943084-1047807817589054-8783492565439332556-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 20" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/C3xbrFXB/737819471-1047807884255714-3337964200712399957-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 22" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/VcT2MBy4/736273085-1047807957589040-1849077296916595353-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 23" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/7tnhJJvm/736778316-1047808250922344-8310428296227850328-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 24" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/Q7FyvFzh/736997191-1047808290922340-5127514428953343910-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 25" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/1fFBXP2g/735981509-1047808320922337-8244228621193277806-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 26" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/0RRHKM3q/491923236-707467071623132-5691183507583519178-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 27" referrerpolicy="no-referrer" loading="lazy">
+          <img src="https://i.ibb.co/d0NQ97xm/737401538-2220603392060336-7589336426966618489-n.jpg" class="gallery-extra" alt="Stodoła Ambroszczówka galeria 28" referrerpolicy="no-referrer" loading="lazy">
+        </div>
+        
+        <label for="gallery-expand" class="gallery-toggle">
+          <span class="toggle-more">Pokaż wszystkie (27) ↓</span>
+          <span class="toggle-less">Zwiń ↑</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- 10. REVIEWS SECTION -->
+    <section id="opinie" class="reviews-section">
+      <div class="section-container">
+        <div class="label-text text-center">OPINIE GOŚCI</div>
+        <div class="ornament text-center">
+          <span class="orn-line"></span>
+          <span class="orn-diamond">◆</span>
+          <span class="orn-line"></span>
+        </div>
+        <h2 class="text-center">Co mówią nasi goście</h2>
+        
+        <div class="reviews-container">
+          <div class="review-block animate-on-scroll">
+            <div class="quote-mark">“</div>
+            <p class="review-quote">
+              Przepiękna stodoła, sympatyczni właściciele, organizacja na najwyższym poziomie, wyśmienite jedzenie z poleconego cateringu. Goście na naszym przyjęciu weselnym byli oczarowani i dopytywali gdzie znaleźliśmy tak cudowne miejsce
+            </p>
+            <div class="review-divider"></div>
+            <div class="review-stars">★★★★★</div>
+            <div class="review-author">— Gość Stodoły</div>
+          </div>
+          
+          <div class="review-block animate-on-scroll delay-200">
+            <div class="quote-mark">“</div>
+            <p class="review-quote">
+              Mieliśmy okazję organizować chrzciny w sali Stodoła Ambroszczówka i jesteśmy bardzo zadowoleni! Wszystko dopięte na ostatni guzik — od organizacji, przez kontakt z właścicielami, aż po pyszne jedzenie. Przemiła atmosfera i klimatyczne miejsce. Polecamy!
+            </p>
+            <div class="review-divider"></div>
+            <div class="review-stars">★★★★★</div>
+            <div class="review-author">— Gość Stodoły</div>
+          </div>
+          
+          <div class="review-block animate-on-scroll delay-400">
+            <div class="quote-mark">“</div>
+            <p class="review-quote">
+              W przepięknej Stodole Ambroszczówka organizowaliśmy chrzciny. Świetny kontakt z właścicielami — przemili ludzie z ogromnym doświadczeniem. Jedzenie przepyszne a obsługa na najwyższym poziomie. Panie animatorki uśmiechnięte i pełne pomysłów. Z całego serca polecam.
+            </p>
+            <div class="review-divider"></div>
+            <div class="review-stars">★★★★★</div>
+            <div class="review-author">— Gość Stodoły</div>
+          </div>
+        </div>
+        
+        <div class="fb-opinions text-center">
+          <a href="https://www.facebook.com/profile.php?id=100070795366007&sk=reviews" target="_blank" class="fb-link">
+            WIĘCEJ OPINII NA FACEBOOKU <i class="fab fa-facebook"></i> →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. CONTACT SECTION -->
+    <section id="kontakt" class="contact-section">
+      <div class="section-container">
+        <div class="label-text text-center text-gold">KONTAKT I REZERWACJE</div>
+        <div class="ornament text-center">
+          <span class="orn-line"></span>
+          <span class="orn-diamond">◆</span>
+          <span class="orn-line"></span>
+        </div>
+        <h2 class="text-center text-white">Zarezerwuj wyjątkowe miejsce.</h2>
+        <p class="contact-tagline text-center">Sprawdź wolne terminy — zadzwoń lub napisz</p>
+        
+        <div class="contact-grid">
+          <div class="contact-left animate-on-scroll">
+            <p class="contact-desc">
+              Zapraszamy do kontaktu telefonicznego lub mailowego. Chętnie opowiemy więcej o dostępnych terminach, warunkach i możliwościach.
+            </p>
+            
+            <div class="contact-rows">
+              <div class="contact-row-item">
+                <div class="contact-row-label">TELEFON</div>
+                <div class="contact-row-value">
+                  <a href="tel:793083178" class="contact-value-link font-serif-strong">793 083 178</a>
+                </div>
+              </div>
+              
+              <div class="contact-row-item">
+                <div class="contact-row-label">E-MAIL</div>
+                <div class="contact-row-value">
+                  <a href="mailto:ambroszczowka@o2.pl" class="contact-value-link">ambroszczowka@o2.pl</a>
+                </div>
+              </div>
+              
+              <div class="contact-row-item">
+                <div class="contact-row-label">ADRES</div>
+                <div class="contact-row-value text-white-muted">Gójszcz, Mrozy 05-320</div>
+              </div>
+              
+              <div class="contact-row-item">
+                <div class="contact-row-label">FACEBOOK</div>
+                <div class="contact-row-value">
+                  <a href="https://www.facebook.com/profile.php?id=100070795366007" target="_blank" class="contact-value-link text-gold-important">Stodoła Ambroszczówka →</a>
+                </div>
+              </div>
+            </div>
+            
+            <a href="tel:793083178" class="contact-cta-btn">ZADZWOŃ: 793 083 178</a>
+            
+            <div class="contact-promo-badge">
+              5% RABATU — przy podpisaniu umowy w tym roku
+            </div>
+          </div>
+          
+          <div class="contact-right animate-on-scroll delay-200">
+            <div id="map-placeholder" class="map-placeholder-box">
+              <!-- WSTAW TUTAJ IFRAME Z GOOGLE MAPS -->
+              <div class="map-placeholder-content">
+                <span class="map-icon text-gold-important"><i class="fas fa-map-marker-alt"></i></span>
+                <div class="map-address-text">Gójszcz, Mrozy 05-320</div>
+                <div class="map-desc-text">Województwo Mazowieckie (6 km od Kałuszyna)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FOOTER -->
+    <footer class="main-footer">
+      <div class="footer-container">
+        <div class="footer-logo">
+          <img src="https://i.ibb.co/Dg8LnxZp/555350645-826081933094978-1567746172789629589-n.jpg" alt="Logo Stodoła Ambroszczówka" class="footer-logo-img">
+          <div class="footer-logo-text">
+            <span class="footer-logo-sub">Stodoła</span>
+            <span class="footer-logo-main script-font">Ambroszczówka</span>
+          </div>
+        </div>
+        
+        <div class="ornament dark-bg">
+          <span class="orn-line"></span>
+          <span class="orn-diamond">◆</span>
+          <span class="orn-line"></span>
+        </div>
+        
+        <div class="footer-info">
+          Gójszcz · Mrozy 05-320 · 793 083 178 · ambroszczowka@o2.pl
+        </div>
+        
+        <div class="footer-copyright">
+          © 2026 Stodoła Ambroszczówka
+        </div>
+      </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox-modal" class="lightbox">
+      <span class="lightbox-close">&times;</span>
+      <img class="lightbox-content" id="lightbox-img" alt="Zoomed image">
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+
+    <!-- Intersection Observer Script for scroll-based animations -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const observerOptions = {
+          root: null,
+          rootMargin: '0px -10% -10% 0px', // start animation slightly before element enters fully
+          threshold: 0.05
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, observerOptions);
+
+        const animateElements = document.querySelectorAll('.animate-on-scroll');
+        animateElements.forEach(el => observer.observe(el));
+
+        // Lightbox functionality
+        const lightbox = document.getElementById('lightbox-modal');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+        const closeBtn = document.querySelector('.lightbox-close');
+
+        document.querySelectorAll('.gallery-grid img').forEach(img => {
+          img.style.cursor = 'zoom-in';
+          img.addEventListener('click', () => {
+            lightboxImg.src = img.src;
+            lightboxCaption.textContent = img.alt || "Stodoła Ambroszczówka";
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden'; // prevent background scrolling
+          });
+        });
+
+        function closeLightbox() {
+          lightbox.classList.remove('active');
+          document.body.style.overflow = '';
+        }
+
+        closeBtn.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', (e) => {
+          if (e.target === lightbox || e.target === closeBtn) {
+            closeLightbox();
+          }
+        });
+
+        // Escape key support for close
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+            closeLightbox();
+          }
+        });
+      });
+    </script>
+
+  </body>
+</html>
